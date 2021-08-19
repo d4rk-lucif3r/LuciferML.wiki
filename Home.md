@@ -2,6 +2,9 @@
 
 # LuciferML a Semi-Automated Machine Learning Library by d4rk-lucif3r
 
+[![Downloads](https://static.pepy.tech/personalized-badge/lucifer-ml?period=month&units=international_system&left_color=black&right_color=orange&left_text=Downloads%20per%20Month)](https://pepy.tech/project/lucifer-ml)
+![ReadTheDocs](https://img.shields.io/readthedocs/luciferml?style=plastic)
+
 ## About
 
 The LuciferML is a Semi-Automated Machine Learning Python Library that works with tabular data. It is designed to save time while doing data analysis. It will help you right from data preprocessing to Data Prediction.
@@ -29,25 +32,19 @@ The LuciferML is a Semi-Automated Machine Learning Python Library that works wit
 
     Example:
 
-     1) All Columns
+     1) All Columns:
 
-         from luciferml.preprocessing import Preprocess as prep
+             from luciferml.preprocessing import Preprocess as prep
+             import pandas as pd
+             dataset = pd.read_csv('/examples/Social_Network_Ads.csv')
+             dataset = prep.skewcorrect(dataset)
 
-         import pandas as pd
+     2) Except column/columns:
 
-         dataset = pd.read_csv('/examples/Social_Network_Ads.csv')
-
-         dataset = prep.skewcorrect(dataset)
-
-     2) Except column/columns
-
-         from luciferml.preprocessing import Preprocess as prep
-
-         import pandas as pd
-
-         dataset = pd.read_csv('/examples/Social_Network_Ads.csv')
-
-         dataset = prep.skewcorrect(dataset,except_columns=['Purchased'])
+             from luciferml.preprocessing import Preprocess as prep
+             import pandas as pd
+             dataset = pd.read_csv('/examples/Social_Network_Ads.csv')
+             dataset = prep.skewcorrect(dataset,except_columns=['Purchased'])
 
     More about Preprocessing [here](https://github.com/d4rk-lucif3r/LuciferML/blob/master/luciferml/supervised/README/Preprocessing.md)
 
@@ -57,14 +54,25 @@ The LuciferML is a Semi-Automated Machine Learning Python Library that works wit
 
     Available Models for Classification
 
-        - 'lr' : 'Logistic Regression',
-        - 'svm': 'Support Vector Machine',
-        - 'knn': 'K-Nearest Neighbours',
-        - 'dt' : 'Decision Trees',
-        - 'nb' : 'Naive Bayes',
-        - 'rfc': 'Random Forest Classifier',
-        - 'xgb': 'XGBoost Classifier',
+        - 'lr'  : 'Logistic Regression',
+        - 'sgd' : 'Stochastic Gradient Descent',
+        - 'perc': 'Perceptron',
+        - 'pass': 'Passive Aggressive Classifier',
+        - 'ridg': 'Ridge Classifier', 
+        - 'svm' : 'Support Vector Machine',
+        - 'knn' : 'K-Nearest Neighbours',
+        - 'dt'  : 'Decision Trees',
+        - 'nb'  : 'Naive Bayes',
+        - 'rfc' : 'Random Forest Classifier',
+        - 'gbc' : 'Gradient Boosting Classifier',
+        - 'ada' : 'AdaBoost Classifier',
+        - 'bag' : 'Bagging Classifier',
+        - 'extc': 'Extra Trees Classifier',
+        - 'lgbm': 'LightGBM Classifier',
+        - 'cat' : 'CatBoost Classifier',
+        - 'xgb' : 'XGBoost Classifier',
         - 'ann' : 'Artificial Neural Network',
+        - 'all' : 'Applies all above classifiers'
 
     Example:
 
@@ -92,10 +100,14 @@ The LuciferML is a Semi-Automated Machine Learning Python Library that works wit
         - 'dt'  : 'Decision Trees',
         - 'rfr' : 'Random Forest Regressor',
         - 'gbr' : 'Gradient Boost Regressor',
-        - 'lgbm': 'LightGB Regressor',
+        - 'ada' : 'AdaBoost Regressor',
+        - 'bag' : 'Bagging Regressor',
+        - 'extr': 'Extra Trees Regressor',
+        - 'lgbm': 'LightGBM Regressor',
         - 'xgb' : 'XGBoost Regressor',
         - 'cat' : 'Catboost Regressor',
         - 'ann' : 'Artificial Neural Network',
+        - 'all' : 'Applies all above regressors'
 
     Example:
 
@@ -109,4 +121,6 @@ The LuciferML is a Semi-Automated Machine Learning Python Library that works wit
 
     More about Regression [here](https://github.com/d4rk-lucif3r/LuciferML/blob/master/luciferml/supervised/README/Regression.md)
 
-## More To be Added Soon
+---
+
+## [To-Do's](https://github.com/d4rk-lucif3r/LuciferML/issues/10)
